@@ -368,7 +368,7 @@ PCSB00731	Adventure,Puzzle
 PCSB00733	Indie,Other,Strategy
 PCSB00734	Indie,Music,Shooter
 PCSB00735	Adventure,Indie,Simulation,Visual Novel
-PCSB00740	Visual Novel
+PCSB00740	Adventure,Simulation,Visual Novel
 PCSB00741	Arcade,Puzzle
 PCSB00743	Adventure,Indie,Platformer
 PCSB00744	Sports
@@ -1022,7 +1022,7 @@ PCSE00640	Adventure,Indie,Platformer
 PCSE00641	RPG,Shooter,Simulation,Strategy
 PCSE00642	Shooter
 PCSE00643	Indie,Music,Shooter
-PCSE00647	Visual Novel
+PCSE00647	Adventure,Simulation,Visual Novel
 PCSE00651	Adventure,Indie,Platformer
 PCSE00653	Adventure,Indie,Simulation,Visual Novel
 PCSE00655	Arcade,Shooter
@@ -1447,7 +1447,7 @@ PCSG00195	Adventure,Other,RPG,Strategy
 PCSG00197	RPG
 PCSG00199	Music
 PCSG00200	Adventure,Visual Novel
-PCSG00203	Visual Novel
+PCSG00203	Adventure,Simulation,Visual Novel
 PCSG00205	Music
 PCSG00206	Adventure,Visual Novel
 PCSG00207	Sports
