@@ -144,7 +144,7 @@ PCSB00254	Arcade,Simulation
 PCSB00255	Adventure,Indie,Platformer,Shooter
 PCSB00258	Indie,Puzzle,Strategy
 PCSB00264	Strategy
-PCSB00265	Puzzle,Simulation,Sports
+PCSB00265	Arcade,Puzzle
 PCSB00272	Adventure,Indie,Platformer,Puzzle
 PCSB00273	Arcade
 PCSB00274	Arcade,Platformer
@@ -380,6 +380,7 @@ PCSB00751	Adventure,Other,RPG,Strategy
 PCSB00760	Indie,Puzzle
 PCSB00762	Racing,Simulation,Sports
 PCSB00763	Fighting
+PCSB00764	Action,Adventure,Platformer,Puzzle
 PCSB00765	Indie,Puzzle,Shooter,Strategy
 PCSB00766	Indie,Puzzle,Shooter,Strategy
 PCSB00767	Action,Arcade,Fighting,Indie
@@ -787,7 +788,7 @@ PCSE00217	RPG
 PCSE00219	Racing,Sports
 PCSE00220	Strategy
 PCSE00224	Adventure,Indie
-PCSE00225	Puzzle,Simulation,Sports
+PCSE00225	Arcade,Puzzle
 PCSE00228	Puzzle,Strategy
 PCSE00229	Arcade
 PCSE00231	RPG
@@ -1033,6 +1034,7 @@ PCSE00663	Arcade,Puzzle,Strategy
 PCSE00665	Arcade,Platformer,Shooter
 PCSE00666	Adventure,Arcade,Indie,RPG,Shooter
 PCSE00667	Racing,Simulation,Sports
+PCSE00670	Action,Adventure,Platformer,Puzzle
 PCSE00671	Indie,Puzzle
 PCSE00672	Other,Simulation,Strategy
 PCSE00673	Adventure,Other,RPG,Strategy
@@ -1549,6 +1551,7 @@ PCSG00388	Music
 PCSG00391	Puzzle
 PCSG00392	Action,Visual Novel
 PCSG00394	Action,Adventure,RPG
+PCSG00398	Adventure,RPG
 PCSG00400	RPG,Shooter
 PCSG00402	Adventure,Visual Novel
 PCSG00404	Sports
@@ -1783,6 +1786,7 @@ PCSG00827	Other,RPG,Strategy
 PCSG00829	Music,Visual Novel
 PCSG00830	RPG
 PCSG00832	Other
+PCSG00836	Action,Adventure,Platformer,Puzzle
 PCSG00837	Adventure,Indie,Platformer
 PCSG00844	Arcade,Fighting
 PCSG00845	Adventure,Visual Novel
@@ -1798,7 +1802,6 @@ PCSG00870	RPG
 PCSG00872	Adventure,Puzzle
 PCSG00874	Adventure,Indie
 PCSG00876	Adventure,Visual Novel
-PCSG00878	RPG
 PCSG00879	Adventure,Indie,Platformer,Shooter
 PCSG00881	Adventure,RPG
 PCSG00882	RPG
